@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60a5fa" stop-opacity="0"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#60a5fa" stop-opacity=".22"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect width="1200" height="270" rx="16"/></clipPath>
+  </defs>
+  <style>.blink{animation:b 2s ease-in-out infinite}@keyframes b{50%{opacity:.3}}</style>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="270" fill="url(#bg)"/>
+    <circle cx="120" cy="40" r="200" fill="url(#glow)"><animate attributeName="r" values="180;230;180" dur="7s" repeatCount="indefinite"/></circle>
+    <rect width="4" height="270" fill="#60a5fa" opacity=".9"/>
+    <rect x="0" y="0" width="1200" height="2" fill="url(#shine)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="269" rx="16" fill="none" stroke="#30363d"/>
+<text x="36" y="62" font-size="30">🛒</text>
+<text x="80" y="58" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#e6edf3">RetailPulse Enterprise</text>
+<text x="81" y="82" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#60a5fa">B2B SaaS · Multi-Tenant</text>
+<text x="36" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#8b949e">Market zincirleri için kapalı devre fiyat</text>
+<text x="36" y="147" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#8b949e">istihbaratı, stok kataloğu ve saha yönetimi</text>
+<text x="36" y="170" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#8b949e">platformu.</text>
+<rect x="36" y="212" width="94" height="26" rx="13" fill="#60a5fa" fill-opacity=".12" stroke="#60a5fa" stroke-opacity=".45"/><text x="83" y="229.5" text-anchor="middle" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#60a5fa">Next.js 15</text>
+<rect x="138.0" y="212" width="79" height="26" rx="13" fill="#60a5fa" fill-opacity=".12" stroke="#60a5fa" stroke-opacity=".45"/><text x="177" y="229.5" text-anchor="middle" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#60a5fa">Supabase</text>
+<rect x="224.8" y="212" width="117" height="26" rx="13" fill="#60a5fa" fill-opacity=".12" stroke="#60a5fa" stroke-opacity=".45"/><text x="283" y="229.5" text-anchor="middle" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#60a5fa">Vercel AI SDK</text>
+<rect x="1034" y="22" width="138" height="26" rx="13" fill="#0d1117" stroke="#30363d"/><circle cx="1050" cy="35" r="4" fill="#22c55e" class="blink"/><text x="1061" y="39.5" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#8b949e">Geliştiriliyor</text>
+<line x1="470" y1="34" x2="470" y2="236" stroke="#30363d"/>
+<circle cx="510" cy="65" r="4" fill="#60a5fa"/>
+<text x="523" y="70" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#e6edf3">Kapalı devre güvenlik</text>
+<text x="523" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#8b949e">Herkese açık kayıt yok; hesapları</text>
+<text x="523" y="117" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#8b949e">yalnızca şirket yöneticisi açar.</text>
+<circle cx="860" cy="65" r="4" fill="#60a5fa"/>
+<text x="873" y="70" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#e6edf3">Fiyat matrisi</text>
+<text x="873" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#8b949e">Şirketin kendi fiyat ve stoğu, rakip</text>
+<text x="873" y="117" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#8b949e">zincirlerle yan yana.</text>
+<circle cx="510" cy="155" r="4" fill="#60a5fa"/>
+<text x="523" y="160" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#e6edf3">Rol &amp; bölge izolasyonu</text>
+<text x="523" y="186" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#8b949e">PostgreSQL RLS ile yönetici, müdür ve</text>
+<text x="523" y="207" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#8b949e">bölge sorumlusu ayrımı.</text>
+<circle cx="860" cy="155" r="4" fill="#60a5fa"/>
+<text x="873" y="160" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#e6edf3">Saha raf tarayıcısı</text>
+<text x="873" y="186" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#8b949e">Raf etiketinden ürün okuma ve kâr marjı</text>
+<text x="873" y="207" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#8b949e">korumalı fiyat önerisi.</text>
+</svg>

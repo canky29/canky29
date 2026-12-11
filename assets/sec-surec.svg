@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84">
+  <defs><linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset=".35" stop-color="#a78bfa" stop-opacity=".25"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+  <linearGradient id="s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1.5 0" dur="5s" repeatCount="indefinite"/></linearGradient></defs>
+  <text x="2" y="40" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" font-weight="600" fill="#a78bfa">02</text>
+  <text x="42" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="700" fill="#e6edf3">Çalışma Şeklim</text>
+  <text x="42" y="66" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8b949e">Fikirden yayındaki ürüne</text>
+  <rect x="2" y="80" width="1196" height="2" fill="url(#l)"/>
+  <rect x="2" y="80" width="400" height="2" fill="url(#s)" opacity=".6"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210">
+  <g>
+    <rect x="20" y="10" width="360" height="190" rx="14" fill="#161b22" stroke="#30363d"/>
+    <rect x="20" y="10" width="360" height="3" rx="1.5" fill="#60a5fa" opacity=".85"/>
+    <circle cx="66" cy="56" r="20" fill="#60a5fa" fill-opacity=".12" stroke="#60a5fa" stroke-opacity=".5"/>
+    <text x="66" y="61" text-anchor="middle" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="700" fill="#60a5fa">01</text>
+    <text x="100" y="63" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#e6edf3">Fikir &amp; İhtiyaç</text>
+    <text x="48" y="120" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8b949e">İşletmenin sorununu dinler,</text><text x="48" y="142" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8b949e">iş akışını ve ekranları</text><text x="48" y="164" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8b949e">kurgularım.</text></g><g>
+    <rect x="420" y="10" width="360" height="190" rx="14" fill="#161b22" stroke="#30363d"/>
+    <rect x="420" y="10" width="360" height="3" rx="1.5" fill="#a78bfa" opacity=".85"/>
+    <circle cx="466" cy="56" r="20" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".5"/>
+    <text x="466" y="61" text-anchor="middle" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="700" fill="#a78bfa">02</text>
+    <text x="500" y="63" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#e6edf3">AI ile Geliştirme</text>
+    <text x="448" y="120" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8b949e">Claude, Gemini ve ChatGPT</text><text x="448" y="142" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8b949e">ile kodu birlikte yazar,</text><text x="448" y="164" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8b949e">adım adım yönlendiririm.</text></g><g>
+    <rect x="820" y="10" width="360" height="190" rx="14" fill="#161b22" stroke="#30363d"/>
+    <rect x="820" y="10" width="360" height="3" rx="1.5" fill="#34d399" opacity=".85"/>
+    <circle cx="866" cy="56" r="20" fill="#34d399" fill-opacity=".12" stroke="#34d399" stroke-opacity=".5"/>
+    <text x="866" y="61" text-anchor="middle" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="700" fill="#34d399">03</text>
+    <text x="900" y="63" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#e6edf3">Test &amp; Yayın</text>
+    <text x="848" y="120" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8b949e">Gerçek senaryolarla dener,</text><text x="848" y="142" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8b949e">düzeltir ve kullanıma</text><text x="848" y="164" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8b949e">hazır hale getiririm.</text></g><line x1="384" y1="105" x2="416" y2="105" stroke="#30363d" stroke-width="2" stroke-dasharray="4 4">
+      <animate attributeName="stroke-dashoffset" values="8;0" dur=".6s" repeatCount="indefinite"/></line>
+    <circle r="3.5" cx="384" cy="105" opacity="0" fill="#c4b5fd"><animate attributeName="cx" values="384;416" dur="1.6s" begin="0.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="1.6s" begin="0.0s" repeatCount="indefinite"/><set attributeName="cy" to="105"/></circle><line x1="784" y1="105" x2="816" y2="105" stroke="#30363d" stroke-width="2" stroke-dasharray="4 4">
+      <animate attributeName="stroke-dashoffset" values="8;0" dur=".6s" repeatCount="indefinite"/></line>
+    <circle r="3.5" cx="784" cy="105" opacity="0" fill="#c4b5fd"><animate attributeName="cx" values="784;816" dur="1.6s" begin="0.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="1.6s" begin="0.8s" repeatCount="indefinite"/><set attributeName="cy" to="105"/></circle>
+</svg>

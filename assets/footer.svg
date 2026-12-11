@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#60a5fa" stop-opacity="0"/><stop offset=".3" stop-color="#60a5fa"/><stop offset=".5" stop-color="#a78bfa"/><stop offset=".7" stop-color="#f472b6"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></linearGradient></defs>
+  <rect x="0" y="20" width="1200" height="1.5" fill="url(#g)" opacity=".7"/>
+  <rect x="0" y="19" width="160" height="3.5" rx="2" fill="#fff" opacity=".5"><animate attributeName="x" values="-160;1200" dur="6s" repeatCount="indefinite"/></rect>
+  <text x="600" y="72" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#c9d1d9">Sürekli öğreniyor, üretiyor ve yeni projeler geliştiriyorum.</text>
+  <text x="600" y="100" text-anchor="middle" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#6e7681">İstanbul  ·  x.com/canky29</text>
+</svg>

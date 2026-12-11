@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34d399" stop-opacity="0"/><stop offset=".5" stop-color="#34d399"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#34d399" stop-opacity=".22"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect width="1200" height="270" rx="16"/></clipPath>
+  </defs>
+  <style>.blink{animation:b 2s ease-in-out infinite}@keyframes b{50%{opacity:.3}}</style>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="270" fill="url(#bg)"/>
+    <circle cx="120" cy="40" r="200" fill="url(#glow)"><animate attributeName="r" values="180;230;180" dur="7s" repeatCount="indefinite"/></circle>
+    <rect width="4" height="270" fill="#34d399" opacity=".9"/>
+    <rect x="0" y="0" width="1200" height="2" fill="url(#shine)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="269" rx="16" fill="none" stroke="#30363d"/>
+<text x="36" y="62" font-size="30">🏋️</text>
+<text x="80" y="58" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#e6edf3">Spor Kulübü &amp; Yaşam Merkezi</text>
+<text x="81" y="82" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#34d399">iOS · Android · Web</text>
+<text x="36" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#8b949e">Üye, eğitmen, diyetisyen ve kulüp yönetimini</text>
+<text x="36" y="147" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#8b949e">tek uygulamada toplayan kapalı devre kulüp</text>
+<text x="36" y="170" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#8b949e">sistemi.</text>
+<rect x="36" y="212" width="109" height="26" rx="13" fill="#34d399" fill-opacity=".12" stroke="#34d399" stroke-opacity=".45"/><text x="91" y="229.5" text-anchor="middle" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#34d399">React Native</text>
+<rect x="153.2" y="212" width="79" height="26" rx="13" fill="#34d399" fill-opacity=".12" stroke="#34d399" stroke-opacity=".45"/><text x="193" y="229.5" text-anchor="middle" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#34d399">Supabase</text>
+<rect x="240.0" y="212" width="94" height="26" rx="13" fill="#34d399" fill-opacity=".12" stroke="#34d399" stroke-opacity=".45"/><text x="287" y="229.5" text-anchor="middle" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#34d399">PostgreSQL</text>
+<line x1="470" y1="34" x2="470" y2="236" stroke="#30363d"/>
+<circle cx="510" cy="65" r="4" fill="#34d399"/>
+<text x="523" y="70" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#e6edf3">Akıllı turnike</text>
+<text x="523" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#8b949e">Tek cihaza kilitli oturum ve 30 saniyede</text>
+<text x="523" y="117" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#8b949e">yenilenen dinamik QR.</text>
+<circle cx="860" cy="65" r="4" fill="#34d399"/>
+<text x="873" y="70" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#e6edf3">Rezervasyon</text>
+<text x="873" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#8b949e">Grup dersi kontenjanı, otomatik yedek</text>
+<text x="873" y="117" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#8b949e">liste ve hatırlatmalar.</text>
+<circle cx="510" cy="155" r="4" fill="#34d399"/>
+<text x="523" y="160" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#e6edf3">Antrenman &amp; beslenme</text>
+<text x="523" y="186" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#8b949e">Kişiye özel programlar, makro hedefleri</text>
+<text x="523" y="207" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#8b949e">ve ölçüm grafikleri.</text>
+<circle cx="860" cy="155" r="4" fill="#34d399"/>
+<text x="873" y="160" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#e6edf3">Yönetim paneli</text>
+<text x="873" y="186" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#8b949e">Üyelik paketleri, dondurma hakları ve</text>
+<text x="873" y="207" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#8b949e">rol bazlı izinler.</text>
+</svg>

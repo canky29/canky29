@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#111827"/></linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60a5fa"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.5 0;0.5 0;-0.5 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="o1"><stop offset="0" stop-color="#3b82f6" stop-opacity=".45"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o2"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".45"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="core"><stop offset="0" stop-color="#a78bfa" stop-opacity=".9"/><stop offset=".6" stop-color="#6366f1" stop-opacity=".35"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1f2937"/></pattern>
+    <linearGradient id="fadeGrid" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".15"/><stop offset=".6" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity=".15"/></linearGradient>
+    <mask id="gm"><rect width="1200" height="320" fill="url(#fadeGrid)"/></mask>
+    <clipPath id="r"><rect width="1200" height="320" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .f { opacity:0; animation: in 1s ease-out forwards; }
+    .d1 { animation-delay:.1s } .d2 { animation-delay:.4s } .d3 { animation-delay:.7s } .d4 { animation-delay:1s }
+    @keyframes in { from { opacity:0; transform: translateY(10px) } to { opacity:1; transform: none } }
+    .pulse { animation: p 3s ease-in-out infinite; transform-origin: 960px 160px; }
+    @keyframes p { 0%,100% { transform: scale(1) } 50% { transform: scale(1.08) } }
+    .blink { animation: b 2s ease-in-out infinite; } @keyframes b { 50% { opacity:.3 } }
+  </style>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)" mask="url(#gm)"/>
+    <circle r="240" fill="url(#o1)"><animateMotion dur="20s" repeatCount="indefinite" path="M120,40 C320,220 40,300 120,40"/></circle>
+    <circle r="260" fill="url(#o2)"><animateMotion dur="24s" repeatCount="indefinite" path="M980,280 C800,120 1150,40 980,280"/></circle>
+    <circle cx="960" cy="160" r="100" fill="none" stroke="#30363d" stroke-dasharray="3 6"/>
+    <circle cx="960" cy="160" r="60" fill="none" stroke="#21262d"/>
+    <g class="pulse"><circle cx="960" cy="160" r="44" fill="url(#core)"/></g>
+    <circle cx="960" cy="160" r="26" fill="#0d1117" stroke="#a78bfa" stroke-opacity=".7"/>
+    <text x="960" y="165" text-anchor="middle" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="700" fill="#c4b5fd">AI</text>
+    <g><animateMotion dur="30s" begin="0.0s" repeatCount="indefinite" path="M1060,160 A100,100 0 1,1 860,160 A100,100 0 1,1 1060,160"/>
+      <circle r="6" fill="#D97757"/><circle r="12" fill="#D97757" fill-opacity=".18"/>
+      <text x="14" y="4" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#D97757">Claude</text></g><g><animateMotion dur="30s" begin="-7.5s" repeatCount="indefinite" path="M1060,160 A100,100 0 1,1 860,160 A100,100 0 1,1 1060,160"/>
+      <circle r="6" fill="#8E75B2"/><circle r="12" fill="#8E75B2" fill-opacity=".18"/>
+      <text x="14" y="4" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#8E75B2">Gemini</text></g><g><animateMotion dur="30s" begin="-15.0s" repeatCount="indefinite" path="M1060,160 A100,100 0 1,1 860,160 A100,100 0 1,1 1060,160"/>
+      <circle r="6" fill="#10A37F"/><circle r="12" fill="#10A37F" fill-opacity=".18"/>
+      <text x="14" y="4" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#10A37F">ChatGPT</text></g><g><animateMotion dur="30s" begin="-22.5s" repeatCount="indefinite" path="M1060,160 A100,100 0 1,1 860,160 A100,100 0 1,1 1060,160"/>
+      <circle r="6" fill="#e6edf3"/><circle r="12" fill="#e6edf3" fill-opacity=".18"/>
+      <text x="14" y="4" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#e6edf3">Ollama</text></g>
+    <rect x=".5" y=".5" width="1199" height="319" rx="18" fill="none" stroke="#30363d"/>
+  </g>
+  <g font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace">
+    <rect x="72" y="64" width="232" height="28" rx="14" fill="#161b22" stroke="#30363d"/>
+    <circle cx="90" cy="78" r="4.5" fill="#22c55e" class="blink"/>
+    <text x="104" y="83" font-size="13" fill="#8b949e">AI ile proje geliştirme</text>
+  </g>
+  <text x="70" y="162" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="-1.5" fill="url(#txt)">Uğurcan</text>
+  <text x="72" y="206" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="500" fill="#c9d1d9">Yapay zekâ modelleri kullanarak projeler geliştiriyorum</text>
+  <g font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#6e7681">
+    <text x="72" y="248">İstanbul</text>
+    <circle cx="153" cy="243" r="2" fill="#484f58"/>
+    <text x="166" y="248">İşletmeler için web &amp; mobil uygulamalar</text>
+  </g>
+</svg>

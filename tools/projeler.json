@@ -1,0 +1,102 @@
+[
+  {
+    "slug": "retailpulse",
+    "emoji": "🛒",
+    "baslik": "RetailPulse Enterprise",
+    "tur": "B2B SaaS · Multi-Tenant",
+    "renk": "#60a5fa",
+    "durum": "Geliştiriliyor",
+    "aciklama": "Market zincirleri için kapalı devre fiyat istihbaratı, stok kataloğu ve saha yönetimi platformu.",
+    "teknolojiler": ["Next.js 15", "Supabase", "Vercel AI SDK"],
+    "ozellikler": [
+      ["Kapalı devre güvenlik", "Herkese açık kayıt yok; hesapları yalnızca şirket yöneticisi açar."],
+      ["Fiyat matrisi", "Şirketin kendi fiyat ve stoğu, rakip zincirlerle yan yana."],
+      ["Rol & bölge izolasyonu", "PostgreSQL RLS ile yönetici, müdür ve bölge sorumlusu ayrımı."],
+      ["Saha raf tarayıcısı", "Raf etiketinden ürün okuma ve kâr marjı korumalı fiyat önerisi."]
+    ]
+  },
+  {
+    "slug": "randevuai",
+    "emoji": "📅",
+    "baslik": "RandevuAI",
+    "tur": "B2B SaaS · Multi-Tenant",
+    "renk": "#a78bfa",
+    "durum": "Geliştiriliyor",
+    "aciklama": "İşletmeler için yapay zekâ destekli randevu ve CRM yönetim platformu.",
+    "teknolojiler": ["TypeScript", "AI", "CRM"],
+    "ozellikler": []
+  },
+  {
+    "slug": "kulup",
+    "emoji": "🏋️",
+    "baslik": "Spor Kulübü & Yaşam Merkezi",
+    "tur": "iOS · Android · Web",
+    "renk": "#34d399",
+    "aciklama": "Üye, eğitmen, diyetisyen ve kulüp yönetimini tek uygulamada toplayan kapalı devre kulüp sistemi.",
+    "teknolojiler": ["React Native", "Supabase", "PostgreSQL"],
+    "ozellikler": [
+      ["Akıllı turnike", "Tek cihaza kilitli oturum ve 30 saniyede yenilenen dinamik QR."],
+      ["Rezervasyon", "Grup dersi kontenjanı, otomatik yedek liste ve hatırlatmalar."],
+      ["Antrenman & beslenme", "Kişiye özel programlar, makro hedefleri ve ölçüm grafikleri."],
+      ["Yönetim paneli", "Üyelik paketleri, dondurma hakları ve rol bazlı izinler."]
+    ]
+  },
+  {
+    "slug": "butik",
+    "emoji": "💪",
+    "baslik": "Butik Salon Üye Uygulaması",
+    "tur": "Mobil",
+    "renk": "#fbbf24",
+    "aciklama": "Butik bir spor salonunun giriş, ders ve eğitmen süreçlerini dijitalleştiren mobil uygulama.",
+    "teknolojiler": ["React Native", "Expo", "Supabase"],
+    "ozellikler": [
+      ["Dinamik QR turnike", "Cihazda anlık üretilen QR ile fiziksel geçiş ve karşılama."],
+      ["PT paketi takibi", "Kalan ders sayısı, planlama ve üye-eğitmen mesajlaşma."],
+      ["Motivasyon", "Haftalık seriler, aylık liderlik tablosu ve başarım rozetleri."]
+    ]
+  },
+  {
+    "slug": "diffrag",
+    "emoji": "📄",
+    "baslik": "Local DiffRAG",
+    "tur": "Yerel AI · RAG",
+    "renk": "#f472b6",
+    "aciklama": "Tamamen bilgisayarda çalışan, ücretsiz çoklu PDF soru-cevap ve doküman karşılaştırma aracı.",
+    "teknolojiler": ["Next.js 15", "Ollama", "SQLite"],
+    "ozellikler": [
+      ["Yerel hibrit arama", "Cosine + BM25 + RRF ile anlamsal ve kesin madde araması."],
+      ["PR tarzı karşılaştırma", "İki belge arasında eklenen, eksik ve çelişen maddeler."],
+      ["Kaynaklı cevaplar", "Tıklanınca ilgili PDF sayfasına giden referanslar."],
+      ["Hedef uzunlukta özet", "1–50 sayfa arası özet, .md ve .pdf dışa aktarım."]
+    ]
+  },
+  {
+    "slug": "yurt",
+    "emoji": "🏠",
+    "baslik": "Yurt Yerleştirme Sistemi",
+    "tur": "Web",
+    "renk": "#22d3ee",
+    "aciklama": "Yurt başvurularını kurallara göre sıralayan, yerleşen ve yedek listelerini çıkaran uygulama.",
+    "teknolojiler": ["Python", "Flask", "Leaflet"],
+    "ozellikler": [
+      ["Başvuru & doğrulama", "TCKN doğrulaması, harita ile konum ve mesafe kontrolü."],
+      ["Kural tabanlı yerleştirme", "Burs, sıralama ve mesafe puanı; uyuma göre oda dağıtımı."],
+      ["Otomatik yedek kaydırma", "Boşalan yatağın sıradaki yedeğe aktarımı ve raporlar."]
+    ]
+  },
+  {
+    "slug": "kocluk",
+    "emoji": "🎯",
+    "baslik": "Koçluk & Yaşam",
+    "tur": "PWA",
+    "renk": "#fb923c",
+    "aciklama": "Spor, beslenme ve DGS/YKS deneme takibini tek yerde toplayan koçluk platformu.",
+    "teknolojiler": ["JavaScript", "Firebase", "Chart.js"],
+    "ozellikler": [
+      ["Antrenman & beslenme", "Kişiye özel program, kalori takibi ve gelişim grafikleri."],
+      ["DGS & YKS analizi", "ÖSYM net kuralına uygun deneme kaydı ve net grafikleri."],
+      ["Antrenör paneli", "Öncelik sıralı dikkat listesi ve şablon kütüphanesi."],
+      ["Paket & gizlilik", "Paket vitrini, onay akışı ve KVKK uyumlu açık rıza."]
+    ]
+  }
+]
