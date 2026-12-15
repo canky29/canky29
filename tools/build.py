@@ -1,9 +1,10 @@
 """Proje kartlarını üretir.
 
-Yeni proje eklemek için tools/projeler.json dosyasına bir kayıt ekleyip
+Yeni kart eklemek için tools/one_cikan.json (öne çıkan), tools/it_projeler.json (ev laboratuvarı)
+veya tools/projeler.json (yazılım projeleri) dosyasına bir kayıt ekleyip
 şunu çalıştırın:  python3 tools/build.py
 Kartlar assets/proje-<slug>.svg olarak yazılır ve README'deki
-PROJELER bölümü otomatik güncellenir.
+IT, LAB ve PROJELER bölümleri otomatik güncellenir.
 """
 import json, os, re, textwrap
 from xml.sax.saxutils import escape
@@ -84,19 +85,31 @@ def card(p):
     return "\n".join(out)
 
 
+LISTELER = [
+    # (json dosyası, README işaretleyici adı)
+    ("one_cikan.json", "IT"),
+    ("it_projeler.json", "LAB"),
+    ("projeler.json", "PROJELER"),
+]
+
+
 def main():
-    projeler = json.load(open(os.path.join(ROOT, "tools", "projeler.json"), encoding="utf-8"))
-    imgs = []
-    for p in projeler:
-        name = f"proje-{p['slug']}.svg"
-        open(os.path.join(ROOT, "assets", name), "w", encoding="utf-8").write(card(p))
-        imgs.append(f'<img src="./assets/{name}" width="100%" alt="{escape(p["baslik"])}" />')
-    block = "<!-- PROJELER:BASLA -->\n" + "\n<br/>\n".join(imgs) + "\n<!-- PROJELER:BITIR -->"
     path = os.path.join(ROOT, "README.md")
     s = open(path, encoding="utf-8").read()
-    s = re.sub(r"<!-- PROJELER:BASLA -->.*?<!-- PROJELER:BITIR -->", lambda m: block, s, flags=re.S)
+    for dosya, isaret in LISTELER:
+        projeler = json.load(open(os.path.join(ROOT, "tools", dosya), encoding="utf-8"))
+        imgs = []
+        for p in projeler:
+            name = f"proje-{p['slug']}.svg"
+            open(os.path.join(ROOT, "assets", name), "w", encoding="utf-8").write(card(p))
+            img = f'<img src="./assets/{name}" width="100%" alt="{escape(p["baslik"])}" />'
+            if p.get("link"):
+                img = f'<a href="{p["link"]}">{img}</a>'
+            imgs.append(img)
+        block = f"<!-- {isaret}:BASLA -->\n" + "\n<br/>\n".join(imgs) + f"\n<!-- {isaret}:BITIR -->"
+        s = re.sub(rf"<!-- {isaret}:BASLA -->.*?<!-- {isaret}:BITIR -->", lambda m: block, s, flags=re.S)
+        print(f"{dosya}: {len(projeler)} kart üretildi.")
     open(path, "w", encoding="utf-8").write(s)
-    print(f"{len(projeler)} proje kartı üretildi.")
 
 
 if __name__ == "__main__":
