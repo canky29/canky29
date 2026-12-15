@@ -16,6 +16,8 @@ Yapay zekâ modellerini kullanarak işletmelerin gerçek ihtiyaçlarına yöneli
 
 Bugüne kadar spor kulüpleri, perakende, yurt yönetimi, randevu sistemleri ve eğitim alanlarında projeler geliştirdim. Şu an **RetailPulse** (perakende fiyat takibi) ve **RandevuAI** (randevu & CRM) üzerinde çalışıyorum.
 
+<sub>🇬🇧 I build web & mobile apps for real business needs using AI models. I design the idea, workflow and UX, and build, test and ship the code together with Claude, Gemini and ChatGPT.</sub>
+
 <br/>
 
 <img src="./assets/sec-surec.svg" width="100%" alt="02 Çalışma Şeklim" />
@@ -45,7 +47,7 @@ Bugüne kadar spor kulüpleri, perakende, yurt yönetimi, randevu sistemleri ve 
 
 **Projelerimde kullanılan teknolojiler**
 
-<img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,python,flask,supabase,postgres,sqlite,firebase&theme=dark&perline=5" />
+<img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,python,flask,supabase,postgres,sqlite,firebase,vercel&theme=dark&perline=6" />
 
 </td>
 </tr>
@@ -54,6 +56,22 @@ Bugüne kadar spor kulüpleri, perakende, yurt yönetimi, randevu sistemleri ve 
 <br/>
 
 <img src="./assets/sec-projeler.svg" width="100%" alt="04 Projeler" />
+
+<div align="center">
+
+| Proje | Alan | Teknoloji |
+|---|---|---|
+| 🛒 **RetailPulse Enterprise** <sub>🟢 geliştiriliyor</sub> | Perakende · B2B SaaS | Next.js 15 · Supabase · Vercel AI SDK |
+| 📅 **RandevuAI** <sub>🟢 geliştiriliyor</sub> | Randevu & CRM · B2B SaaS | TypeScript · AI |
+| 🏋️ **Spor Kulübü & Yaşam Merkezi** | Spor · iOS / Android / Web | React Native · Supabase · PostgreSQL |
+| 💪 **Butik Salon Üye Uygulaması** | Spor · Mobil | React Native · Expo · Supabase |
+| 📄 **Local DiffRAG** | Yerel AI · RAG | Next.js 15 · Ollama · SQLite |
+| 🏠 **Yurt Yerleştirme Sistemi** | Yurt yönetimi · Web | Python · Flask · Leaflet |
+| 🎯 **Koçluk & Yaşam** | Eğitim · PWA | JavaScript · Firebase · Chart.js |
+
+</div>
+
+<br/>
 
 <!-- PROJELER:BASLA -->
 <img src="./assets/proje-retailpulse.svg" width="100%" alt="RetailPulse Enterprise" />
