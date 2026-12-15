@@ -1,69 +1,59 @@
 <div align="center">
 
-<img src="./assets/banner-it.svg" width="100%" alt="Uğurcan Kaya · Bilgi İşlem · IT Support · Sistem &amp; Ağ" />
+<img src="./assets/banner-v4.svg" width="100%" alt="Uğurcan · Yapay zekâ modelleri kullanarak projeler geliştiriyorum" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1400&color=8B949E&center=true&vCenter=true&width=700&lines=Windows+Server+%C2%B7+Active+Directory+%C2%B7+Group+Policy;IP%2C+DNS%2C+DHCP%2C+VLAN+%C2%B7+Cisco+Packet+Tracer;Kullan%C4%B1c%C4%B1+deste%C4%9Fi+%C2%B7+Donan%C4%B1m+%C2%B7+Ar%C4%B1za+giderme;Help+desk+ready+%C2%B7+TR+%2F+EN" alt="" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1400&color=8B949E&center=true&vCenter=true&width=700&lines=Fikir+%E2%86%92+Yapay+zek%C3%A2+modelleri+%E2%86%92+%C3%87al%C4%B1%C5%9Fan+%C3%BCr%C3%BCn;%C4%B0%C5%9Fletmelerin+ger%C3%A7ek+ihtiya%C3%A7lar%C4%B1+i%C3%A7in+uygulamalar" alt="" /></a>
 
-<img src="https://img.shields.io/badge/Durum-İş_arıyorum_·_Open_to_work-22c55e?style=flat-square&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/Konum-İstanbul-161b22?style=flat-square&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/İngilizce-Orta_·_Intermediate-161b22?style=flat-square&labelColor=0d1117" />
-<a href="https://x.com/canky29"><img src="https://img.shields.io/badge/X-@canky29-161b22?style=flat-square&logo=x&logoColor=white&labelColor=0d1117" /></a>
+<a href="https://x.com/canky29"><img src="https://img.shields.io/badge/X-@canky29-161b22?style=flat-square&logo=x&logoColor=white&labelColor=0d1117" /></a> <img src="https://img.shields.io/badge/Konum-İstanbul-161b22?style=flat-square&labelColor=0d1117" />
 
 </div>
 
 <br/>
 
-<img src="./assets/sec-hakkimda.svg" width="100%" alt="01 Hakkımda · About me" />
+<img src="./assets/sec-hakkimda.svg" width="100%" alt="01 Hakkımda" />
 
-🇹🇷 İstanbul Üniversitesi-Cerrahpaşa **Bilgisayar Programcılığı** bölümünden 2025'te mezun oldum. Bilgi işlem departmanında, özellikle **sistem ve network** tarafında çalışmak istiyorum; otel ve kurumsal firmalardaki bilgi işlem ekipleri hedefim. Evde kurduğum sanal ortamda Windows Server, Active Directory, Windows 11 ve Ubuntu üzerinde kullanıcı yönetimi, ağ ayarları, yazıcı ve dosya paylaşımı üzerine pratik yapıyorum. Donanım, format, sürücü kurulumu ve temel ağ arızalarını çözebiliyorum. Henüz iş deneyimim yok; öğrenmeye açık, sorumluluk alan ve vardiyalı çalışmaya uygun biriyim.
+Yapay zekâ modellerini kullanarak işletmelerin gerçek ihtiyaçlarına yönelik web ve mobil projeler geliştiriyorum. Fikri, iş akışını ve kullanıcı deneyimini ben kurguluyorum; kodu Claude, Gemini ve ChatGPT gibi araçlarla birlikte yazıp test ediyor, çalışır hale getiriyorum.
 
-🇬🇧 I graduated in 2025 from İstanbul University-Cerrahpaşa (**Computer Programming**, associate degree) and I'm looking for my first **IT Support / System & Network** role, ideally in a hotel or corporate IT team. In my home lab I practise Windows Server, Active Directory, Group Policy, DNS/DHCP, Windows 11 and Ubuntu: user management, network settings, printers and file shares. I can handle hardware, OS installs, drivers and basic network troubleshooting. No professional experience yet, but I learn fast, take ownership and I'm available for shift work.
-
-<br/>
-
-<img src="./assets/sec-yetkinlikler.svg" width="100%" alt="02 Yetkinlikler · Skills" />
-
-<img src="./assets/yetkinlikler.svg" width="100%" alt="Windows &amp; Server · Ağ · Destek &amp; Donanım · Linux &amp; Betik" />
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,powershell,bash,py,c,java,html,css,js,git&theme=dark" alt="Windows, Linux, Ubuntu, PowerShell, Bash, Python, C, Java, HTML, CSS, JavaScript, Git" />
-</p>
+Bugüne kadar spor kulüpleri, perakende, yurt yönetimi, randevu sistemleri ve eğitim alanlarında projeler geliştirdim. Şu an **RetailPulse** (perakende fiyat takibi) ve **RandevuAI** (randevu & CRM) üzerinde çalışıyorum.
 
 <br/>
 
-<img src="./assets/sec-one-cikan.svg" width="100%" alt="03 Öne çıkan proje · Featured" />
+<img src="./assets/sec-surec.svg" width="100%" alt="02 Çalışma Şeklim" />
 
-<!-- IT:BASLA -->
-<a href="https://github.com/canky29/it-support-handbook"><img src="./assets/proje-handbook.svg" width="100%" alt="IT Support Handbook" /></a>
-<!-- IT:BITIR -->
-
-<div align="center">
-
-**[📘 Türkçe rehber](https://github.com/canky29/it-support-handbook#-türkçe)** · **[📗 English guide](https://github.com/canky29/it-support-handbook#-english)** · **[🧪 Lab'ler / Labs](https://github.com/canky29/it-support-handbook/tree/main/labs)** · **[⚙️ Betikler / Scripts](https://github.com/canky29/it-support-handbook/tree/main/scripts)**
-
-</div>
+<img src="./assets/surec.svg" width="100%" alt="Fikir & İhtiyaç → AI ile Geliştirme → Test & Yayın" />
 
 <br/>
 
-<img src="./assets/sec-lab.svg" width="100%" alt="04 Ev laboratuvarı · Home lab" />
+<img src="./assets/sec-araclar.svg" width="100%" alt="03 Araçlar" />
 
-<!-- LAB:BASLA -->
-<img src="./assets/proje-sanal-sirket.svg" width="100%" alt="Sanal Şirket Ağı" />
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Yapay zekâ modelleri**
+
+<img src="https://img.shields.io/badge/Claude-161b22?style=for-the-badge&logo=claude&logoColor=D97757" />
+<img src="https://img.shields.io/badge/ChatGPT-161b22?style=for-the-badge&logo=openai&logoColor=10A37F" />
+<img src="https://img.shields.io/badge/Gemini-161b22?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" />
+<img src="https://img.shields.io/badge/DeepSeek-161b22?style=for-the-badge&logo=deepseek&logoColor=4D6BFE" />
+<img src="https://img.shields.io/badge/Qwen-161b22?style=for-the-badge&logo=qwen&logoColor=615CED" />
+<img src="https://img.shields.io/badge/Ollama-161b22?style=for-the-badge&logo=ollama&logoColor=white" />
+<img src="https://img.shields.io/badge/Antigravity-161b22?style=for-the-badge&logo=googlegemini&logoColor=4285F4" />
+
+</td>
+<td width="50%" valign="top">
+
+**Projelerimde kullanılan teknolojiler**
+
+<img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,python,flask,supabase,postgres,sqlite,firebase&theme=dark&perline=5" />
+
+</td>
+</tr>
+</table>
+
 <br/>
-<img src="./assets/proje-otel-agi.svg" width="100%" alt="Otel Ağı Simülasyonu" />
-<br/>
-<img src="./assets/proje-betikler.svg" width="100%" alt="Küçük Otomasyon Betikleri" />
-<!-- LAB:BITIR -->
 
-<br/>
-
-<img src="./assets/sec-projeler.svg" width="100%" alt="05 Yazılım projeleri · Side projects" />
-
-Boş zamanlarımda Claude, Gemini ve ChatGPT gibi yapay zekâ araçlarıyla işletmeler için küçük web ve mobil uygulamalar da geliştiriyorum. *In my spare time I also build small web & mobile apps for businesses with AI coding tools.*
-
-<details>
-<summary><b>Projeleri göster · Show projects</b></summary>
-<br/>
+<img src="./assets/sec-projeler.svg" width="100%" alt="04 Projeler" />
 
 <!-- PROJELER:BASLA -->
 <img src="./assets/proje-retailpulse.svg" width="100%" alt="RetailPulse Enterprise" />
@@ -80,8 +70,6 @@ Boş zamanlarımda Claude, Gemini ve ChatGPT gibi yapay zekâ araçlarıyla işl
 <br/>
 <img src="./assets/proje-kocluk.svg" width="100%" alt="Koçluk &amp; Yaşam" />
 <!-- PROJELER:BITIR -->
-
-</details>
 
 <br/>
 
