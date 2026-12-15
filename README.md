@@ -16,7 +16,7 @@ Yapay zekâ modellerini kullanarak işletmelerin gerçek ihtiyaçlarına yöneli
 
 Bugüne kadar spor kulüpleri, perakende, yurt yönetimi, randevu sistemleri ve eğitim alanlarında projeler geliştirdim. Şu an **RetailPulse** (perakende fiyat takibi) ve **RandevuAI** (randevu & CRM) üzerinde çalışıyorum.
 
-<sub>🇬🇧 I build web & mobile apps for real business needs using AI models. I design the idea, workflow and UX, and build, test and ship the code together with Claude, Gemini and ChatGPT.</sub>
+<img src="./assets/istatistik.svg" width="100%" alt="7 proje · 5 sektör · 2 aktif geliştirme · 3 platform" />
 
 <br/>
 
@@ -28,50 +28,11 @@ Bugüne kadar spor kulüpleri, perakende, yurt yönetimi, randevu sistemleri ve 
 
 <img src="./assets/sec-araclar.svg" width="100%" alt="03 Araçlar" />
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Yapay zekâ modelleri**
-
-<img src="https://img.shields.io/badge/Claude-161b22?style=for-the-badge&logo=claude&logoColor=D97757" />
-<img src="https://img.shields.io/badge/ChatGPT-161b22?style=for-the-badge&logo=openai&logoColor=10A37F" />
-<img src="https://img.shields.io/badge/Gemini-161b22?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" />
-<img src="https://img.shields.io/badge/DeepSeek-161b22?style=for-the-badge&logo=deepseek&logoColor=4D6BFE" />
-<img src="https://img.shields.io/badge/Qwen-161b22?style=for-the-badge&logo=qwen&logoColor=615CED" />
-<img src="https://img.shields.io/badge/Ollama-161b22?style=for-the-badge&logo=ollama&logoColor=white" />
-<img src="https://img.shields.io/badge/Antigravity-161b22?style=for-the-badge&logo=googlegemini&logoColor=4285F4" />
-
-</td>
-<td width="50%" valign="top">
-
-**Projelerimde kullanılan teknolojiler**
-
-<img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,python,flask,supabase,postgres,sqlite,firebase,vercel&theme=dark&perline=6" />
-
-</td>
-</tr>
-</table>
+<img src="./assets/araclar.svg" width="100%" alt="Yapay zekâ modelleri: Claude, ChatGPT, Gemini, DeepSeek, Qwen, Ollama, Antigravity · Teknolojiler: TypeScript, JavaScript, Next.js, React, React Native, Expo, Tailwind, Python, Flask, Supabase, PostgreSQL, SQLite, Firebase" />
 
 <br/>
 
 <img src="./assets/sec-projeler.svg" width="100%" alt="04 Projeler" />
-
-<div align="center">
-
-| Proje | Alan | Teknoloji |
-|---|---|---|
-| 🛒 **RetailPulse Enterprise** <sub>🟢 geliştiriliyor</sub> | Perakende · B2B SaaS | Next.js 15 · Supabase · Vercel AI SDK |
-| 📅 **RandevuAI** <sub>🟢 geliştiriliyor</sub> | Randevu & CRM · B2B SaaS | TypeScript · AI |
-| 🏋️ **Spor Kulübü & Yaşam Merkezi** | Spor · iOS / Android / Web | React Native · Supabase · PostgreSQL |
-| 💪 **Butik Salon Üye Uygulaması** | Spor · Mobil | React Native · Expo · Supabase |
-| 📄 **Local DiffRAG** | Yerel AI · RAG | Next.js 15 · Ollama · SQLite |
-| 🏠 **Yurt Yerleştirme Sistemi** | Yurt yönetimi · Web | Python · Flask · Leaflet |
-| 🎯 **Koçluk & Yaşam** | Eğitim · PWA | JavaScript · Firebase · Chart.js |
-
-</div>
-
-<br/>
 
 <!-- PROJELER:BASLA -->
 <img src="./assets/proje-retailpulse.svg" width="100%" alt="RetailPulse Enterprise" />
