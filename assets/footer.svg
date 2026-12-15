@@ -1,7 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#60a5fa" stop-opacity="0"/><stop offset=".3" stop-color="#60a5fa"/><stop offset=".5" stop-color="#a78bfa"/><stop offset=".7" stop-color="#f472b6"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></linearGradient></defs>
-  <rect x="0" y="20" width="1200" height="1.5" fill="url(#g)" opacity=".7"/>
-  <rect x="0" y="19" width="160" height="3.5" rx="2" fill="#fff" opacity=".5"><animate attributeName="x" values="-160;1200" dur="6s" repeatCount="indefinite"/></rect>
-  <text x="600" y="72" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#c9d1d9">Sürekli öğreniyor, üretiyor ve yeni projeler geliştiriyorum.</text>
-  <text x="600" y="100" text-anchor="middle" font-family="'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#6e7681">İstanbul  ·  x.com/canky29</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#60a5fa" stop-opacity="0"/><stop offset=".25" stop-color="#60a5fa"/><stop offset=".5" stop-color="#a78bfa"/><stop offset=".75" stop-color="#f472b6"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#a78bfa" stop-opacity=".25"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="600" cy="40" rx="420" ry="70" fill="url(#glow)"/>
+  <path d="M0 40 C 200 10, 400 70, 600 40 S 1000 10, 1200 40" fill="none" stroke="url(#g)" stroke-width="2">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 40 C 200 10, 400 70, 600 40 S 1000 10, 1200 40;M0 40 C 200 70, 400 10, 600 40 S 1000 70, 1200 40;M0 40 C 200 10, 400 70, 600 40 S 1000 10, 1200 40"/>
+  </path>
+  <circle r="4" fill="#fff"><animateMotion dur="6s" repeatCount="indefinite" path="M0 40 C 200 10, 400 70, 600 40 S 1000 10, 1200 40"/></circle>
+  <text x="600" y="108" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#f0f6fc">Sürekli öğreniyor, üretiyor ve yeni projeler geliştiriyorum.</text>
+  <text x="600" y="142" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" fill="#6e7681">📍 İstanbul   ·   𝕏 x.com/canky29</text>
 </svg>
